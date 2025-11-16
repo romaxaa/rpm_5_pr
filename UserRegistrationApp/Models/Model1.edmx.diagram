@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="cb4ffe8ae83941e3a0479bc1a9da4a37" Name="Diagram1" ZoomLevel="85">
+        <EntityTypeShape EntityType="pr_4_rpmModel.Auth" Width="1.5" PointX="5.25" PointY="6.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="pr_4_rpmModel.Clients" Width="1.5" PointX="3" PointY="6" IsExpanded="true" />
+        <EntityTypeShape EntityType="pr_4_rpmModel.Contracts" Width="1.5" PointX="8.25" PointY="6.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="pr_4_rpmModel.Projects" Width="1.5" PointX="10.5" PointY="6" IsExpanded="true" />
+        <EntityTypeShape EntityType="pr_4_rpmModel.Reports" Width="1.5" PointX="12.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="pr_4_rpmModel.Statuses" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="pr_4_rpmModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="pr_4_rpmModel.Tasks" Width="1.5" PointX="15.75" PointY="6.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="pr_4_rpmModel.TechnicalTasks" Width="1.5" PointX="12.75" PointY="2.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="pr_4_rpmModel.Users" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <AssociationConnector Association="pr_4_rpmModel.FK__Auth__ClientID__656C112C" ManuallyRouted="false" />
+        <AssociationConnector Association="pr_4_rpmModel.FK__Auth__Programmer__66603565" ManuallyRouted="false" />
+        <AssociationConnector Association="pr_4_rpmModel.FK__Clients__StatusI__398D8EEE" ManuallyRouted="false" />
+        <AssociationConnector Association="pr_4_rpmModel.FK__Contracts__Clien__3C69FB99" ManuallyRouted="false" />
+        <AssociationConnector Association="pr_4_rpmModel.FK__Contracts__Statu__3D5E1FD2" ManuallyRouted="false" />
+        <AssociationConnector Association="pr_4_rpmModel.FK__Projects__Contra__403A8C7D" ManuallyRouted="false" />
+        <AssociationConnector Association="pr_4_rpmModel.FK__Projects__Status__412EB0B6" ManuallyRouted="false" />
+        <AssociationConnector Association="pr_4_rpmModel.FK__Reports__Project__5070F446" ManuallyRouted="false" />
+        <AssociationConnector Association="pr_4_rpmModel.FK__Tasks__ProjectID__4BAC3F29" ManuallyRouted="false" />
+        <AssociationConnector Association="pr_4_rpmModel.FK__Technical__Proje__440B1D61" ManuallyRouted="false" />
+        <AssociationConnector Association="pr_4_rpmModel.FK__Reports__StatusI__5165187F" ManuallyRouted="false" />
+        <AssociationConnector Association="pr_4_rpmModel.FK__Tasks__StatusID__4D94879B" ManuallyRouted="false" />
+        <AssociationConnector Association="pr_4_rpmModel.FK__Technical__Statu__44FF419A" ManuallyRouted="false" />
+        <AssociationConnector Association="pr_4_rpmModel.FK__Tasks__Programme__4CA06362" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
